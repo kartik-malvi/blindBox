@@ -1,0 +1,15 @@
+<svg width="800" height="800" viewBox="0 0 800 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="800" rx="48" fill="#100B09"/>
+  <circle cx="400" cy="252" r="176" fill="url(#paint0_radial)"/>
+  <path d="M248 586C286 502 338 454 400 454C462 454 514 502 552 586" stroke="#FF8A3D" stroke-width="24" stroke-linecap="round"/>
+  <path d="M302 234L400 162L498 234L470 412H330L302 234Z" fill="#281612" stroke="#FF8A3D" stroke-width="18"/>
+  <path d="M334 286H466" stroke="#FF8A3D" stroke-width="14" stroke-linecap="round"/>
+  <path d="M320 350L400 314L480 350" stroke="#FF8A3D" stroke-width="14" stroke-linecap="round"/>
+  <text x="104" y="716" fill="#FF8A3D" font-family="Arial, sans-serif" font-size="56" letter-spacing="12">SOLAR MARAUDER</text>
+  <defs>
+    <radialGradient id="paint0_radial" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(400 252) rotate(90) scale(176)">
+      <stop stop-color="#FF8A3D" stop-opacity="0.38"/>
+      <stop offset="1" stop-color="#FF8A3D" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+</svg>

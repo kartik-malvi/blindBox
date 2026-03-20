@@ -1,0 +1,15 @@
+<svg width="800" height="800" viewBox="0 0 800 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="800" rx="48" fill="#0C0A10"/>
+  <rect x="104" y="96" width="592" height="592" rx="54" fill="url(#paint0_linear)" stroke="#E7AB37" stroke-width="16"/>
+  <path d="M286 228L340 308L280 428" stroke="#E7AB37" stroke-width="22" stroke-linecap="round"/>
+  <path d="M514 228L460 308L520 428" stroke="#E7AB37" stroke-width="22" stroke-linecap="round"/>
+  <path d="M278 474C320 434 362 414 400 414C438 414 480 434 522 474" stroke="#E7AB37" stroke-width="28" stroke-linecap="round"/>
+  <path d="M318 250C352 220 377 205 400 205C423 205 448 220 482 250V398H318V250Z" fill="#1A1011" stroke="#E7AB37" stroke-width="18"/>
+  <text x="116" y="724" fill="#E7AB37" font-family="Arial, sans-serif" font-size="56" letter-spacing="12">GILDED ONI</text>
+  <defs>
+    <linearGradient id="paint0_linear" x1="104" y1="96" x2="696" y2="688" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#241315"/>
+      <stop offset="1" stop-color="#090A0D"/>
+    </linearGradient>
+  </defs>
+</svg>

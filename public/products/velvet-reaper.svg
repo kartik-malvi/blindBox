@@ -1,0 +1,9 @@
+<svg width="800" height="800" viewBox="0 0 800 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="800" rx="48" fill="#12070D"/>
+  <path d="M222 586C278 498 338 450 400 450C462 450 522 498 578 586" stroke="#D36A9C" stroke-width="24" stroke-linecap="round"/>
+  <path d="M316 208L400 154L484 208L450 432H350L316 208Z" fill="#220C16" stroke="#D36A9C" stroke-width="18"/>
+  <path d="M364 258L340 428" stroke="#D36A9C" stroke-width="12" stroke-linecap="round"/>
+  <path d="M436 258L460 428" stroke="#D36A9C" stroke-width="12" stroke-linecap="round"/>
+  <path d="M302 336H498" stroke="#D36A9C" stroke-width="14" stroke-linecap="round"/>
+  <text x="136" y="718" fill="#D36A9C" font-family="Arial, sans-serif" font-size="56" letter-spacing="12">VELVET REAPER</text>
+</svg>

@@ -1,0 +1,9 @@
+<svg width="800" height="800" viewBox="0 0 800 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="800" rx="48" fill="#090C12"/>
+  <path d="M232 572C286 490 340 446 400 446C460 446 514 490 568 572" stroke="#D0D5DD" stroke-width="22" stroke-linecap="round"/>
+  <path d="M222 238L356 346L284 460L184 364L222 238Z" fill="#1A2230" stroke="#D0D5DD" stroke-width="16"/>
+  <path d="M578 238L444 346L516 460L616 364L578 238Z" fill="#1A2230" stroke="#D0D5DD" stroke-width="16"/>
+  <path d="M332 250L400 184L468 250L446 408H354L332 250Z" fill="#101722" stroke="#D0D5DD" stroke-width="16"/>
+  <circle cx="400" cy="336" r="24" fill="#D0D5DD"/>
+  <text x="116" y="716" fill="#D0D5DD" font-family="Arial, sans-serif" font-size="56" letter-spacing="12">CHROME SERAPH</text>
+</svg>

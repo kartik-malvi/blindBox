@@ -1,0 +1,16 @@
+<svg width="800" height="800" viewBox="0 0 800 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="800" rx="48" fill="#060D12"/>
+  <rect x="116" y="96" width="568" height="568" rx="48" fill="url(#paint0_linear)" stroke="#44D1FF" stroke-width="14"/>
+  <path d="M282 236L400 168L518 236L482 416H318L282 236Z" fill="#0D1C24" stroke="#44D1FF" stroke-width="16"/>
+  <path d="M340 252L308 412" stroke="#44D1FF" stroke-width="12" stroke-linecap="round"/>
+  <path d="M400 238L372 414" stroke="#44D1FF" stroke-width="12" stroke-linecap="round"/>
+  <path d="M460 252L432 414" stroke="#44D1FF" stroke-width="12" stroke-linecap="round"/>
+  <path d="M236 582C302 500 356 454 400 454C444 454 498 500 564 582" stroke="#44D1FF" stroke-width="24" stroke-linecap="round"/>
+  <text x="116" y="718" fill="#44D1FF" font-family="Arial, sans-serif" font-size="56" letter-spacing="12">QUANTUM TIGER</text>
+  <defs>
+    <linearGradient id="paint0_linear" x1="116" y1="96" x2="684" y2="664" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B1B22"/>
+      <stop offset="1" stop-color="#071016"/>
+    </linearGradient>
+  </defs>
+</svg>
